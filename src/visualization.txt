@@ -1,0 +1,12 @@
+# object symbol color (one ASCII symbol, or "space")
+# colors: none red green yellow blue purple cyan white gray
+player @ green
+ally A green
+enemy X red
+factory F cyan
+floor . none
+medium_floor ~ yellow
+hard_floor ^ purple
+status_cell S blue
+double_status_cell T purple
+wall W gray
