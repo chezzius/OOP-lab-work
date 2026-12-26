@@ -1,0 +1,7 @@
+Up w
+Down s
+Left a
+Right d
+Abilities e
+Viewmode v
+Menu m
